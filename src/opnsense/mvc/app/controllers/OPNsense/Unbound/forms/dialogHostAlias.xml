@@ -29,6 +29,15 @@
         <help>Domain of the host, e.g. example.com. When left empty, the value defined in the parent override is used.</help>
     </field>
     <field>
+        <id>alias.local_zone_type</id>
+        <label>Local Zone Type</label>
+        <type>dropdown</type>
+        <help>Create a local-zone for this host. For wildcard A/AAAA aliases, select 'redirect' to answer subdomain queries with this host's address.</help>
+        <grid_view>
+            <visible>false</visible>
+        </grid_view>
+    </field>
+    <field>
         <id>alias.description</id>
         <label>Description</label>
         <type>text</type>

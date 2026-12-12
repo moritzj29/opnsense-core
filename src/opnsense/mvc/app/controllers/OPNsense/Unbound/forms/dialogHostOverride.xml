@@ -79,6 +79,15 @@
         <help>TTL of the host, e.g. 3600</help>
     </field>
     <field>
+        <id>host.local_zone_type</id>
+        <label>Local Zone Type</label>
+        <type>dropdown</type>
+        <help>Create a local-zone for this host. For wildcard A/AAAA overrides, select 'redirect' to answer subdomain queries with this host's address.</help>
+        <grid_view>
+            <visible>false</visible>
+        </grid_view>
+    </field>
+    <field>
         <id>host.addptr</id>
         <label>Add PTR record</label>
         <type>checkbox</type>
