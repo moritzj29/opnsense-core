@@ -504,6 +504,8 @@ function unbound_add_host_entries($ifconfig_details)
     $local_zone_type = $general['local_zone_type'];
 
     $unbound_entries = "local-zone: \"{$config['system']['domain']}\" {$local_zone_type}\n";
+    // explicit local-zone of same type for localhost in case overrides for system domain are defined later
+    $unbound_entries .= "local-zone: \"localhost.{$config['system']['domain']}\" {$local_zone_type}\n";
 
     $unbound_entries .= "local-data-ptr: \"127.0.0.1 localhost\"\n";
     $unbound_entries .= "local-data: \"localhost A 127.0.0.1\"\n";
